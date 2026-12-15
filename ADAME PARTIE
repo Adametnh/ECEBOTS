@@ -1,0 +1,3 @@
+Ce qu’il faut faire : Assurer le déplacement du drone et du robot dans simulation.c (calcul de la case cible, vérification des limites de la grille et des obstacles infranchissables), piloter l’avancement de l’équipe jusqu’à dimanche et coordonner l’assemblage final du rapport.  
+
+Comment procéder : Fais générer par IA la fonction de déplacement/collision en lui fournissant les constantes et variables déjà définies (NB_LIGNES, NB_COLONNES, grille, positions drone/robot, obstacles). Teste-la en isolation (bord de grille, case obstacle, case libre) avant de la brancher au reste. Côté rapport, mets à jour le planning réel vs prévisionnel et centralise les sections des autres.  
