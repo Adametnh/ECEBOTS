@@ -1,0 +1,24 @@
+# Noms de variables et fonctions communs
+
+## Variables principales
+- `grille[NB_LIGNES][NB_COLONNES]`
+- `detecte[NB_LIGNES][NB_COLONNES]`
+- `ligneDrone`, `colonneDrone`
+- `ligneRobot`, `colonneRobot`
+- `chargeRobot`
+- `nbDechetsPresents`, `nbDechetsDetectes`, `nbDechetsCollectes`, `nbDechetsDeposes`
+- `tauxCollecte`, `tour`, `pilote`, `simulationEnCours`
+
+## Fonctions prévues
+- `initialiserSimulation(...)`
+- `estDansGrille(int ligne, int colonne)`
+- `deplacementAutorise(int ligneCible, int colonneCible, int estDrone)`
+- `deplacerEngin(int *ligne, int *colonne, int dLigne, int dColonne, int estDrone)`
+- `apparaitreDechets(...)`
+- `detecterDechetsDrone(...)`
+- `traiterActionRobot(...)`
+- `mettreAJourStatistiques(...)`
+- `initialiserAffichage(void)`
+- `afficherSimulation(...)`
+- `lireToucheNonBloquante(void)`
+- `main(void)`
