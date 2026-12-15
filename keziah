@@ -1,0 +1,3 @@
+Affichage console, saisie clavier non bloquante (conio.h) & détection droneCe qu’il faut faire : Développer l’affichage de la réserve (en respectant la séparation IHM / simulation et affichage_console.h), la lecture non bloquante des touches via conio.h, et la détection des déchets sur la case du drone + ses 8 cases voisines.   
+
+Comment procéder : Fais générer par IA la boucle de lecture clavier (kbhit() / getch()) et les fonctions d’affichage séparées de la logique interne, puis vérifie la détection des 9 cases en gérant bien les bords de la grille pour éviter tout dépassement d’indice. Côté rapport, prends en charge les captures d’écran commentées des tests (affichage initial, déplacement, détection autour du drone, cas limites) et le graphe d’appels final.
