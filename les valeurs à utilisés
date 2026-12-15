@@ -1,0 +1,17 @@
+# Valeurs communes
+
+- `NB_LIGNES = 15`
+- `NB_COLONNES = 30`
+- `CASE_LIBRE = 0`
+- `CASE_OBSTACLE = 1`
+- `CASE_CENTRE = 2`
+- `CASE_DECHET = 3`
+- `NON_DETECTE = 0`
+- `DETECTE = 1`
+- `PILOTE_DRONE = 0`
+- `PILOTE_ROBOT = 1`
+- `CAPACITE_ROBOT = 3`
+- `PROBA_DECHET = 10`
+- `MAX_TENTATIVES = 100`
+- `NB_DECHETS_TOUR = 1`
+- Touches : `z/s/q/d` (déplacement), `e` (changer drone/robot), `x` (quitter)
